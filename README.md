@@ -10,7 +10,7 @@ Git Commit Discipline (4+ meaningful phases)
 
 Final Review (Human-in-the-loop verification)
 
-1. Project Requirements
+## Project Requirements
 
 Build a simple Python project that has:
 
@@ -20,27 +20,27 @@ Automated Tests: Let the Agent write and run pytest.
 
 Reproducibility: A grader should be able to run your demo using a single command.
 
-2. The Vibe Coding Workflow
+## The Vibe Coding Workflow
 
 You are the "Director." The Agent is the "Cutter." You must prompt the Agent through these four distinct Git commit phases:
 
-Phase 1: Scaffold (Commit #1)
+ - Phase 1: Scaffold (Commit #1)
 
 Prompt the Agent to create the project structure (src/, tests/, pyproject.toml). No logic yet.
 
-Phase 2: Tests / RED (Commit #2)
+ - Phase 2: Tests / RED (Commit #2)
 
 Prompt the Agent to write a failing test for your feature. Verify that the test fails.
 
-Phase 3: Implementation / GREEN (Commit #3)
+ - Phase 3: Implementation / GREEN (Commit #3)
 
 Prompt the Agent to implement the feature logic until all tests pass.
 
-Phase 4: Final Review (Commit #4)
+ - Phase 4: Final Review (Commit #4)
 
 Prompt the Agent to polish the README, clean up comments, and fix any bugs found during your demo.
 
-3. Human "Final Review"
+## Human "Final Review"
 
 While the Agent writes the code, you are responsible for the final check. Before your last commit, you must verify:
 
@@ -54,8 +54,9 @@ While the Agent writes the code, you are responsible for the final check. Before
 
 Do extra fix as needed.
 
-4. Recommended Structure
+## Recommended Structure
 
+```
 your-repo/
 ├── README.md           # Instructions & Demo commands
 ├── pyproject.toml      # Dependencies (pytest, etc.)
@@ -63,14 +64,14 @@ your-repo/
 │   └── your_package/   # Core logic
 └── tests/
     └── test_feature.py # Agent-generated tests
+```
 
+## Quick Ideas
 
-5. Quick Ideas
+ - Idea 1: Bouncing Ball. Simulate gravity/bouncing math. Test: Does velocity flip when hitting the floor?
 
-Idea 1: Bouncing Ball. Simulate gravity/bouncing math. Test: Does velocity flip when hitting the floor?
+ - Idea 2: Mini CLI. A unit converter or todo list. Test: Does input X return output Y?
 
-Idea 2: Mini CLI. A unit converter or todo list. Test: Does input X return output Y?
-
-6. Submission
+## Submission
 
 Directly to GitHub Classroom commit history showing the 4 phases above.
